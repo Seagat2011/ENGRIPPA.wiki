@@ -1,10 +1,15 @@
 Welcome to the VMBAIN wiki!
 
+Attributes of VMBAIN 
+
 VMBAIN
- + Flexibility / less brittle
- + Model reuse
+ + Flexible / less brittle
+ + Model reuse / Can be repurposed
  + CPU Core assignable
  + GPU Friendly 
+ + Extensible 
+ + Patchable
+ + Editable runtime 
  - Code Size
  - Performance 
  - Coarse grained
@@ -13,5 +18,8 @@ Artificial Neural Networks
  + Performance 
  + Code size
  + Fine grained
+ - Cryptic / Unreadable runtime
  - Reuse
  - Brittle 
+ - Not patchable
+ - Not extensible 
