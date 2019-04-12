@@ -1,20 +1,20 @@
-Welcome to the VMBAIN wiki!
+Welcome to the our wiki!
 
-Attributes of VMBAIN 
+Attributes of our virtual machine  
 
-VMBAIN
+VIRTUAL MACHINE ATTRIBUTES
  + Flexible / less brittle
- + Model reuse / Can be repurposed
- + CPU Core assignable
+ + Model can be reused / Can be repurposed
+ + CPU/Core re-assignable
  + GPU Friendly 
- + Extensible 
+ + Fully Extensible 
  + Patchable
  + Editable runtime 
  - Code Size
  - Performance 
  - Coarse grained
 
-Artificial Neural Networks 
+v. Artificial Neural Networks 
  + Performance 
  + Code size
  + Fine grained
@@ -23,3 +23,13 @@ Artificial Neural Networks
  - Brittle 
  - Not patchable
  - Not extensible 
+
+# Example Use for
+-Banking
+-Compilers Design & Translation
+-E-commerce 
+-Law
+-Law Enforcement
+-Theorem Proving
+-Database Design 
+-Research 
