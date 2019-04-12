@@ -32,4 +32,5 @@ EXAMPLE USE FOR
 * Law Enforcement 
 * Theorem Proving 
 * Database Design 
+* Data Stream Compression
 * Research | Research Topics
