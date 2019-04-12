@@ -24,12 +24,12 @@ v. Artificial Neural Networks
  - Not patchable
  - Not extensible 
 
-# Example Use for
--Banking
--Compilers Design & Translation
--E-commerce 
--Law
--Law Enforcement
--Theorem Proving
--Database Design 
--Research 
+EXAMPLE USE FOR
+* Banking 
+* Compilers Design & Translation 
+* E-commerce 
+* Law 
+* Law Enforcement 
+* Theorem Proving 
+* Database Design 
+* Research | Research Topics
