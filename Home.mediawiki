@@ -1,7 +1,5 @@
 Welcome to the our wiki!
 
-Attributes of our virtual machine  
-
 (VM) VIRTUAL MACHINE ATTRIBUTES
  + Flexible / less brittle
  + Model can be reused / Can be repurposed
@@ -24,7 +22,7 @@ v. Artificial Neural Networks
  - Not patchable
  - Not extensible 
 
-EXAMPLE USES
+EXAMPLE APPLICATIONS 
 * Finance 
 * Technology   
 * Law Enforcement 
