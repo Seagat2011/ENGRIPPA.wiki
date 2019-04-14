@@ -1,4 +1,4 @@
-Welcome to the our wiki!
+Welcome to our wiki!
 
 (VM) VIRTUAL MACHINE ATTRIBUTES
  + Flexible / less brittle
