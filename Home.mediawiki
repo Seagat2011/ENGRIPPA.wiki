@@ -2,7 +2,7 @@ Welcome to the our wiki!
 
 Attributes of our virtual machine  
 
-VIRTUAL MACHINE ATTRIBUTES
+(VM) VIRTUAL MACHINE ATTRIBUTES
  + Flexible / less brittle
  + Model can be reused / Can be repurposed
  + CPU/Core re-assignable
@@ -18,19 +18,14 @@ v. Artificial Neural Networks
  + Performance 
  + Code size
  + Fine grained
- - Cryptic / Unreadable runtime
+ - Cryptic Source / Unreadable runtime
  - Reuse
  - Brittle 
  - Not patchable
  - Not extensible 
 
-EXAMPLE USE FOR
-* Banking 
-* Compilers Design & Translation 
-* E-commerce 
-* Law 
+EXAMPLE USES
+* Finance 
+* Technology   
 * Law Enforcement 
-* Theorem Proving 
-* Database Design 
-* Data Stream Compression
-* Research | Research Topics
+* Academic Research | Research Topics
