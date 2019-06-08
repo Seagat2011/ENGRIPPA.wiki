@@ -31,4 +31,18 @@ Say, we wish to add a (M)ersienne prime flag to test for Mersienne primes, which
   }
 ```
 
-Any input which matches this pattern will return prime as the rhs.
+Any input which matches this pattern will return prime as the rhs
+
+```javascript 
+  let PSR = [
+    Parity ? 1 : 0,
+    Carry ? 1 : 0,
+    Overflow ? 1 : 0,
+    Auxiliary ? 1 : 0,
+    Trap ? 1 : 0,
+    Zero ? 1 : 0,
+    Interrupt ? 1 : 0,
+    Supervisor ? 1 : 0,
+    Mersienne ? 1 : 0
+  ].join('')
+```
