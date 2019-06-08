@@ -21,7 +21,14 @@ Say, we wish to add a (M)ersienne prime flag to test for Mersienne primes, which
 
 ```javascript 
   let tt000 = {
-    lhs:'[ num, doubled:2, add, num:1 ]'
+    lhs:'[ num, doubled:2, add:'+', num:1 ]'
+    rhs:'{ prime:true }'
+  }
+
+let tt001 = {
+    lhs:'[ num, doubled:2, minus:'-', num:1 ]'
     rhs:'{ prime:true }'
   }
 ```
+
+Any input which matches this pattern will return prime as the rhs.
