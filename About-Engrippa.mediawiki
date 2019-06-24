@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-(VM) VIRTUAL MACHINE ATTRIBUTES
+ENGRIPPA (VM) VIRTUAL MACHINE ATTRIBUTES
  + Flexible / less brittle
  + Model can be reused / Can be repurposed
  + CPU/Core re-assignable
@@ -12,7 +12,7 @@ Welcome to our wiki!
  - Performance 
  - Coarse grained
 
-v. Artificial Neural Networks 
+Artificial Neural Networks 
  + Performance 
  + Code size
  + Fine grained
