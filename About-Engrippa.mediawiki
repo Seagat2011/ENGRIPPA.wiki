@@ -26,4 +26,4 @@ EXAMPLE APPLICATIONS
 * Finance 
 * Technology   
 * Law Enforcement 
-* Academic Research | Research Topics
+* Academic
